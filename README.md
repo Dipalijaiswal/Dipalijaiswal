@@ -74,6 +74,7 @@ An e-commerce website inspired by the Flipkart online shopping platform.
 - 💼 LinkedIn: [Dipali Jaiswal](https://www.linkedin.com/in/dipali04/)
 - 🐙 GitHub: [Dipalijaiswal](https://github.com/Dipalijaiswal)
 - 💻 LeetCode: [Dipali Jaiswal](https://leetcode.com/u/dipalijaiswal098/)
+- 🟢 [GeeksforGeeks](https://www.geeksforgeeks.org/profile/dipalijaij870?tab=activity)
 
 ---
 
