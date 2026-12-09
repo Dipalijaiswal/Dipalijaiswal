@@ -26,33 +26,41 @@ I'm passionate about building responsive, scalable, and user-friendly web applic
 
 ## 🚀 My Projects
 
-### 1. TradeSphere
+### 1. TradeSphere – Stock Trading Platform
+
 A full-stack stock trading platform featuring authentication, portfolio management, watchlists, order placement, and interactive charts.
 
 **Tech Stack:** React.js, Node.js, Express.js, MongoDB, Chart.js
 
-🔗 [GitHub Repository](https://github.com/Dipalijaiswal/TradeSphere)  
-🌐 [Live Demo](https://trade-sphere-jet.vercel.app/)
+- 🔗 [GitHub Repository](https://github.com/Dipalijaiswal/TradeSphere)
+- 🌐 [Live Demo](https://trade-sphere-jet.vercel.app/)
 
 ### 2. N-Queen Visualizer
+
 An interactive visualization of the N-Queens problem using the backtracking algorithm.
 
 **Tech Stack:** HTML, CSS, JavaScript
 
-🔗 [GitHub Repository](https://github.com/Dipalijaiswal/nqueen-visualizer)  
-🌐 [Live Demo](https://nqueen-visualizer-vert.vercel.app/)
+- 🔗 [GitHub Repository](https://github.com/Dipalijaiswal/nqueen-visualizer)
+- 🌐 [Live Demo](https://nqueen-visualizer-vert.vercel.app/)
 
 ### 3. Food Ordering Application
+
 An Angular-based web application that allows users to explore food items and place food orders.
 
 **Tech Stack:** Angular, TypeScript, HTML, CSS
 
-🔗 [GitHub Repository](https://github.com/Dipalijaiswal/food-ordering-app)
+- 🔗 [GitHub Repository](https://github.com/Dipalijaiswal/food-ordering-app)
+- 🌐 [Live Demo](https://food-ordering-app-birw.vercel.app/)
 
 ### 4. Flipkart Clone
-An e-commerce website inspired by an online shopping platform.
 
-**Tech Stack:** Add the actual technologies used in your project.
+An e-commerce website inspired by the Flipkart online shopping platform.
+
+**Tech Stack:** HTML, CSS, JavaScript
+
+- 🔗 [GitHub Repository](https://github.com/Dipalijaiswal/flipkart-clone)
+- 🌐 [Live Demo](https://flipkart-clone-three-sable.vercel.app/)
 
 ## 📚 Currently Learning
 
@@ -65,7 +73,8 @@ An e-commerce website inspired by an online shopping platform.
 
 - 💼 LinkedIn: [Dipali Jaiswal](https://www.linkedin.com/in/dipali04/)
 - 🐙 GitHub: [Dipalijaiswal](https://github.com/Dipalijaiswal)
-- 💻 LeetCode: dipalijaiswal098
+- 💻 LeetCode: [Dipali Jaiswal](https://leetcode.com/u/dipalijaiswal098/)
+
 ---
 
 ### 💡 Code. Learn. Build. Repeat. 🚀
