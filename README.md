@@ -8,7 +8,7 @@ I'm passionate about building responsive, scalable, and user-friendly web applic
 
 - 🎓 MCA Candidate at Lovely Professional University
 - 💻 Interested in Full Stack Web Development
-- 🌱 Learning and building with React.js, Node.js, Express.js and MongoDB
+- 🌱 Learning and building with React.js, Node.js, Express.js, and MongoDB
 - 🧠 Practicing Data Structures and Algorithms
 - 🚀 Building real-world web development projects
 
@@ -20,40 +20,52 @@ I'm passionate about building responsive, scalable, and user-friendly web applic
 
 **Database:** MongoDB, MySQL
 
-**Programming:**  C++
+**Programming:** C++
 
 **Tools:** Git, GitHub, VS Code, Postman
 
 ## 🚀 My Projects
 
 ### 1. TradeSphere
-Full-stack stock trading platform with portfolio management, watchlists, order placement, authentication and interactive charts.
+A full-stack stock trading platform featuring authentication, portfolio management, watchlists, order placement, and interactive charts.
 
 **Tech Stack:** React.js, Node.js, Express.js, MongoDB, Chart.js
 
+🔗 [GitHub Repository](https://github.com/Dipalijaiswal/TradeSphere)  
+🌐 [Live Demo](https://trade-sphere-jet.vercel.app/)
+
 ### 2. N-Queen Visualizer
-Interactive visualization of the N-Queens problem using the backtracking algorithm.
+An interactive visualization of the N-Queens problem using the backtracking algorithm.
 
 **Tech Stack:** HTML, CSS, JavaScript
 
+🔗 [GitHub Repository](https://github.com/Dipalijaiswal/nqueen-visualizer)  
+🌐 [Live Demo](https://nqueen-visualizer-vert.vercel.app/)
+
 ### 3. Food Ordering Application
-A web application for convenient online food ordering.
+An Angular-based web application that allows users to explore food items and place food orders.
+
+**Tech Stack:** Angular, TypeScript, HTML, CSS
+
+🔗 [GitHub Repository](https://github.com/Dipalijaiswal/food-ordering-app)
 
 ### 4. Flipkart Clone
 An e-commerce website inspired by an online shopping platform.
 
+**Tech Stack:** Add the actual technologies used in your project.
+
 ## 📚 Currently Learning
 
-- Advanced DSA
+- Advanced Data Structures and Algorithms
 - Full Stack Development
 - Problem Solving
 - Software Development
 
 ## 🤝 Connect With Me
 
-- LinkedIn: https://www.linkedin.com/in/dipali04/
-- GitHub: https://github.com/Dipalijaiswal
-
+- 💼 LinkedIn: [Dipali Jaiswal](https://www.linkedin.com/in/dipali04/)
+- 🐙 GitHub: [Dipalijaiswal](https://github.com/Dipalijaiswal)
+- 💻 LeetCode: dipalijaiswal098
 ---
 
 ### 💡 Code. Learn. Build. Repeat. 🚀
