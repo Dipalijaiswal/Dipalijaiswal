@@ -71,8 +71,6 @@ An e-commerce website inspired by the Flipkart online shopping platform.
 
 ## 🤝 Connect With Me
 
-## 🤝 Connect With Me
-
 - 💼 [LinkedIn](https://www.linkedin.com/in/dipali04/)
 - 🐙 [GitHub](https://github.com/Dipalijaiswal)
 - 💻 [LeetCode](https://leetcode.com/u/dipalijaiswal098/)
