@@ -62,6 +62,38 @@ An e-commerce website inspired by the Flipkart online shopping platform.
 - 🔗 [GitHub Repository](https://github.com/Dipalijaiswal/flipkart-clone)
 - 🌐 [Live Demo](https://flipkart-clone-three-sable.vercel.app/)
 
+### 5. Shortest Path Finder – Pathfinding Visualizer
+
+An interactive web-based pathfinding visualizer that uses Dijkstra's Algorithm to find the shortest path between a starting point and a destination while avoiding obstacles.
+
+**Key Features:**
+- Interactive grid-based visualization
+- Shortest path calculation using Dijkstra's Algorithm
+- Set starting point and destination
+- Add obstacles to the grid
+- Visualize the algorithm's exploration process
+
+**Tech Stack:** HTML, CSS, JavaScript, Dijkstra's Algorithm
+
+- 🔗 [GitHub Repository](https://github.com/Dipalijaiswal/Shortest-Path-Finder)
+- 🌐 [Live Demo](https://shortest-path-finder-olive-chi.vercel.app/)
+
+### 6. SIGMAGPT – AI Chat Application
+
+SIGMAGPT is a chat application with a static frontend and an Express.js backend integrated with the Gemini API. It uses MongoDB to store chat history.
+
+**Key Features:**
+- Static chat frontend
+- Express.js backend integrated with Gemini API
+- MongoDB chat history storage
+- Backend deployment using Render
+- Frontend deployment using Vercel
+
+**Tech Stack:** JavaScript, Node.js, Express.js, Gemini API, MongoDB, Vercel, Render
+
+- 🔗 [GitHub Repository](https://github.com/Dipalijaiswal/SIGMAGPT)
+- 🌐 [Live Demo](https://sigmagpt-livid-seven.vercel.app/)
+
 ## 📚 Currently Learning
 
 - Advanced Data Structures and Algorithms
@@ -71,12 +103,9 @@ An e-commerce website inspired by the Flipkart online shopping platform.
 
 ## 🤝 Connect With Me
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/dipali04/)
-- 🐙 [GitHub](https://github.com/Dipalijaiswal)
-- 💻 [LeetCode](https://leetcode.com/u/dipalijaiswal098/)
-- 🟢 [GeeksforGeeks](https://www.geeksforgeeks.org/profile/dipalijaij870?tab=activity)
-
-
----
+- 💼 [LinkedIn: Dipali Jaiswal](https://www.linkedin.com/in/dipali04/)
+- 🐙 [GitHub: Dipalijaiswal](https://github.com/Dipalijaiswal)
+- 💻 [LeetCode: Dipali Jaiswal](https://leetcode.com/u/dipalijaiswal098/)
+- 🟢 [GeeksforGeeks – Activity Profile](https://www.geeksforgeeks.org/profile/dipalijaij870?tab=activity)
 
 ### 💡 Code. Learn. Build. Repeat. 🚀
